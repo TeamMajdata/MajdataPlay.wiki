@@ -32,9 +32,9 @@ Foreword: Majdata Play is an open-source software that allows you to play custom
 
 Additionally, this project adheres to the GPL-3.0 license, which stipulates:
 
-Freedom to Use: You are free to use and distribute this software.
+* Freedom to Use: You are free to use and distribute this software.
 
-Open Code: Any modifications or derivative works based on this software must publicly disclose their source code.
+* Open Code: Any modifications or derivative works based on this software must publicly disclose their source code.
 
 Please note that this project’s code is unaffiliated with any official software and was built entirely from scratch. If this concerns you, refrain from using it.
 
