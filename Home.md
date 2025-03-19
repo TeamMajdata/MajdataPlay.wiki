@@ -28,7 +28,7 @@ Majdata Play是一个让你能玩到maimai自制谱的开源软件。
 
 Foreword: Majdata Play is an open-source software that allows you to play custom charts for maimai.
 
-"Open-source" means this is a collaborative project where anyone can contribute to or modify the code. It also means that neither I, LeZi  nor any other contributors are obligated to assist you with issues.
+"Open-source" means this is a collaborative project where anyone can contribute to or modify the code. **It also means that neither I, LeZi nor any other contributors are obligated to assist you with issues.**
 
 Additionally, this project adheres to the GPL-3.0 license, which stipulates:
 
