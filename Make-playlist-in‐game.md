@@ -1,3 +1,4 @@
+See also:[制作段位](https://github.com/LingFeng-bbben/MajdataPlay/wiki/%E5%88%B6%E4%BD%9C%E6%AE%B5%E4%BD%8D)
 ![幻灯片1](https://github.com/user-attachments/assets/3645e6e6-7fc3-4d8c-b3a0-a4716dfa11e0)
 ![幻灯片2](https://github.com/user-attachments/assets/8e2e0b91-9577-436c-b0d6-87d004bd0262)
 ![幻灯片3](https://github.com/user-attachments/assets/2cce9773-a6b7-45ba-b797-ab12121463d4)
