@@ -22,7 +22,7 @@ Note the id is string, used for game to pull charts in next step.
 
 Hash is the md5-b64 hash of the maidata.txt file. This is related to score saving.
 
-Sample code to calculate hash:
+#### Sample code to calculate hash:
 
 ```C#
 var chartHash = MD5.Create().ComputeHash(File.ReadAllBytes(maidatapath + "maidata.txt"));
