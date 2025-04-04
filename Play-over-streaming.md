@@ -50,6 +50,8 @@ You can play over streaming by using a software that can offer low latency, high
 
 ## 2. On your Gaming PC
 
+Open regedit by using `Start+R` and type `regedit`
+
 * **Turn off all touch guestures by using registry editor:**<br>
     ![image](https://github.com/user-attachments/assets/b1d56832-f38b-4b54-941d-b5cd03f6f682)
 
@@ -62,7 +64,7 @@ You can play over streaming by using a software that can offer low latency, high
     taskkill -f -im explorer.exe
     ```
 * **Modify `settings.json` of `MajdataPlay`:**<br>
-    Open it with your text editor and set the parameter of `TouchSimulationRadius` to `0.6` to `0.7`:
+    Open it with your text editor and set the parameter of `TouchSimulationRadius` to `0.6` to `0.7` (Up to you):
     ```json
     ...
     "TouchPanel": {
@@ -74,4 +76,4 @@ You can play over streaming by using a software that can offer low latency, high
 
 ***
 
-Injoy it!
+Enjoy it!
