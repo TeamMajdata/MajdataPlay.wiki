@@ -2,6 +2,9 @@
 
 You can play over streaming by using a software that can offer low latency, high frame rates, native touch event pass through (such as combination of `Sunshine` & `Moonlight`).
 
+> [!NOTE]
+> If you already have touchscreen on your system, see section [here](#optimize-touch-settings-to-improve-the-touch-experience) to enhance windows touch experience.
+
 > [!WARNING]
 > Requires supported high-end GPUs and mobile devices with iOS or Android (iPad is recommended).
 >
@@ -20,6 +23,8 @@ You can play over streaming by using a software that can offer low latency, high
 1. Download from [here](https://github.com/LizardByte/Sunshine/releases/tag/v2025.122.141614).
 
 2. Install and open it to set up as a Sunshine server on your lan.
+
+3. Wired connection will have extra stability. Such as the `USB network sharing` on Android.
 
 > [!NOTE]
 > You need to get other things ready by yourself.
@@ -50,13 +55,37 @@ You can play over streaming by using a software that can offer low latency, high
 
 ## 2. On your Gaming PC
 
-Open regedit by using `Start+R` and type `regedit`
+Open regedit by using `Start+R` and type `regedit`.
 
-* **Turn off all touch guestures by using registry editor:**<br>
-    ![image](https://github.com/user-attachments/assets/b1d56832-f38b-4b54-941d-b5cd03f6f682)
+> [!NOTE]
+> These modification needs reboot to take effect!
+
+* **Turn off all touch guestures and its animations by using registry editor:**<br>
+    ```
+    ("HKEY_CURRENT_USER\Control Panel\Cursors", "GestureVisualization", "0")
+    ("HKEY_CURRENT_USER\Control Panel\Cursors", "ContactVisualization", "0")
+    ```
+    Turn off hold for right click:
+    ```
+    ("HKEY_CURRENT_USER\SOFTWARE\Microsoft\Wisp\Touch", "TouchMode_hold", "0")
+    ("HKEY_CURRENT_USER\SOFTWARE\Microsoft\Wisp\Touch", "TouchModeN_HoldTime_Animation", "0")
+    ("HKEY_CURRENT_USER\SOFTWARE\Microsoft\Wisp\Touch", "TouchModeN_HoldTime_BeforeAnimation", "0")
+    ```
+    Turn off swipes from edge:
+    ```
+    ("HKEY_CURRENT_USER\SOFTWARE\Microsoft\Wisp\Touch", "Thumb_Flick_Enabled", "0")
+    ("HKEY_CURRENT_USER\SOFTWARE\Microsoft\Wisp\Touch", "Right_Edgy_Enabled", "0")
+    ("HKEY_CURRENT_USER\SOFTWARE\Microsoft\Wisp\Touch", "Left_Edgy_Enabled", "0")
+    ```
+
+> [!WARNING]
+> "TouchGate" will completely turn off windows touch, so don't touch it!
 
 * **Turn off windows touch prediction latency by using registry editor:**<br>
-    ![image](https://github.com/user-attachments/assets/b355f55c-ae55-43d7-b0ea-711d6fec1a07)
+    ```
+    ("HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\TouchPrediction", "Latency", "1")
+    ("HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\TouchPrediction", "SampleTime", "1")
+    ```
 
 * **[OPTIONAL] Forcefully terminate the exlporer.exe process to avoid extra gestures:**<br>
     Use this command:
