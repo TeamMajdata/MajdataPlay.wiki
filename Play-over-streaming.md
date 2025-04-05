@@ -6,11 +6,9 @@ You can play over streaming by using a software that can offer low latency, high
 > If you already have touchscreen on your system, see section [here](#optimize-touch-settings-to-improve-the-touch-experience) to enhance windows touch experience.
 
 > [!WARNING]
-> Requires supported high-end GPUs and mobile devices with iOS or Android (iPad is recommended).
->
 > Requires a stable WiFi or ethernet environment.
 >
-> Requires `MajdataPlay` version `Alpha 3.7` or higher.
+> Requires `MajdataPlay` version `Alpha 4.7` or higher.
 >
 > Experience is not as good as any native mobile rhythm game, ***please do NOT try to use it as a alternative to a big iPod!***
 
@@ -27,8 +25,6 @@ You can play over streaming by using a software that can offer low latency, high
 3. Wired connection will have extra stability. Such as the `USB network sharing` on Android.
 
 > [!NOTE]
-> You need to get other things ready by yourself.
->
 > You can also use `Apollo`, a fork of `Sunshine` with modified functions.
 
 ## 2. Download `Moonlight` on your mobile devices
@@ -60,18 +56,28 @@ Open regedit by using `Start+R` and type `regedit`.
 > [!NOTE]
 > These modification needs reboot to take effect!
 
-* **Turn off all touch guestures and its animations by using registry editor:**<br>
+* **Turn off all touch guesture animations by using registry editor:**<br>
     ```
     ("HKEY_CURRENT_USER\Control Panel\Cursors", "GestureVisualization", "0")
     ("HKEY_CURRENT_USER\Control Panel\Cursors", "ContactVisualization", "0")
     ```
-    Turn off hold for right click:
+> [!IMPORTANT]  
+> Windows will try to modify `GestureVisualization` key on start up. To keep this value after reboot:
+> 
+> Navigate to Edit->Permission->Advanced and stop it inherit permissions.
+> 
+> Change owner to admin and delete all other permissions except for admin.
+> 
+> Cancel Admin's full-control access and change it to read-only.
+
+
+* **Turn off hold for right click:**
     ```
     ("HKEY_CURRENT_USER\SOFTWARE\Microsoft\Wisp\Touch", "TouchMode_hold", "0")
     ("HKEY_CURRENT_USER\SOFTWARE\Microsoft\Wisp\Touch", "TouchModeN_HoldTime_Animation", "0")
     ("HKEY_CURRENT_USER\SOFTWARE\Microsoft\Wisp\Touch", "TouchModeN_HoldTime_BeforeAnimation", "0")
     ```
-    Turn off swipes from edge:
+* **Turn off swipes from edge:**
     ```
     ("HKEY_CURRENT_USER\SOFTWARE\Microsoft\Wisp\Touch", "Thumb_Flick_Enabled", "0")
     ("HKEY_CURRENT_USER\SOFTWARE\Microsoft\Wisp\Touch", "Right_Edgy_Enabled", "0")
@@ -81,7 +87,7 @@ Open regedit by using `Start+R` and type `regedit`.
 > [!WARNING]
 > "TouchGate" will completely turn off windows touch, so don't touch it!
 
-* **Turn off windows touch prediction latency by using registry editor:**<br>
+* **Turn off windows touch prediction latency:**<br>
     ```
     ("HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\TouchPrediction", "Latency", "1")
     ("HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\TouchPrediction", "SampleTime", "1")
