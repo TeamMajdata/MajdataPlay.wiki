@@ -56,7 +56,7 @@ SUBSYSTEM=="hidraw", ATTRS{idVendor}=="2e3c", ATTRS{idProduct}=="5750", GROUP="p
 SUBSYSTEM=="hidraw", ATTRS{idVendor}=="0e8f", ATTRS{idProduct}=="1224", GROUP="plugdev", MODE="0660"
 ```
 
-If your controller does not match the three types above, modify the corresponding `idVendor` (i.e., VID) and `idProduct` (i.e., PID). Note that these values **are in hexadecimal**.
+If your controller does not match the three types above, modify the corresponding `idVendor` (i.e., VID) and `idProduct` (i.e., PID). Note: these values **are in hexadecimal**.
 
 Execute the following commands to reload and activate the rules:
 
